@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Student Registration</title><link rel="stylesheet" href="style.css"></head>
+<body><header class="topbar"><a class="brand" href="/">Campus<span>Connect</span></a><a class="admin-link" href="/admin">Admin login ↗</a></header>
+<main class="wrap"><section class="intro"><div class="eyebrow">STUDENT INFORMATION PORTAL</div><h1>Your details.<br><span>Your next step.</span></h1><p>Complete the form below to submit your student information. Fields marked * are required.</p><div class="secure-note"> <span>●</span> Your information is submitted securely to the institute's registration database.</div></section>
+<section class="panel"><div class="panel-head"><div><div class="eyebrow">REGISTRATION FORM</div><h2>Student details</h2></div><div class="step">01 <span>/ 01</span></div></div>
+<form id="studentForm"><div class="section-label">PERSONAL INFORMATION</div><div class="form-grid">
+<label class="wide">Full name *<input name="fullName" placeholder="Enter your full name" maxlength="100" required></label>
+<label>Email address *<input name="email" type="email" placeholder="you@example.com" maxlength="150" required></label>
+<label>Mobile number *<input name="phone" type="tel" placeholder="e.g. 9876543210" maxlength="20" required></label>
+<label>Date of birth<input name="dateOfBirth" type="date"></label>
+<label>Gender<select name="gender"><option value="">Select gender</option><option>Female</option><option>Male</option><option>Other</option><option>Prefer not to say</option></select></label>
+</div><div class="section-label spaced">EDUCATION INFORMATION</div><div class="form-grid">
+<label>Course / programme *<input name="course" placeholder="e.g. B.Sc. Computer Science" maxlength="100" required></label>
+<label>Current year / semester *<input name="studyYear" placeholder="e.g. First Year / Semester 1" maxlength="40" required></label>
+<label class="wide">College / institution name *<input name="college" placeholder="Enter your college name" maxlength="150" required></label>
+<label>City<input name="city" placeholder="Your city" maxlength="100"></label>
+<label>Parent / guardian phone<input name="guardianPhone" type="tel" placeholder="Optional contact number" maxlength="20"></label>
+</div><label class="consent"><input type="checkbox" id="consent" required><span>I confirm that the information provided is accurate and agree to its use for student registration and communication. *</span></label>
+<div class="actions"><p id="message" role="status"></p><button id="submitBtn" type="submit">Submit information <span>→</span></button></div></form></section><p class="footnote">Please contact your institute if you need to correct information after submitting.</p></main><script src="app.js"></script></body></html>
